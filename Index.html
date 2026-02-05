@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For My Thangam 🤍</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: radial-gradient(circle at top, #3b0a0a, #120000);
+      overflow: hidden;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 90%;
+      animation: fadeIn 3s ease-in-out;
+    }
+
+    h1, p {
+      animation: floatText 6s ease-in-out infinite;
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.2em;
+      line-height: 1.8;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    @keyframes floatText {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-12px); }
+    }
+
+    /* Floating kisses */
+    .kiss {
+      position: absolute;
+      bottom: -50px;
+      font-size: 24px;
+      animation: rise 8s linear infinite;
+      opacity: 0.8;
+    }
+
+    @keyframes rise {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0;
+      }
+      20% { opacity: 1; }
+      100% {
+        transform: translateY(-120vh) translateX(40px);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>HI AARTHIGA 🤍🌙😘</h1>
+
+    <p>
+      THIS YOUR CHIMPU MARS MITHUN FIGHT CLUB HERO 💯😂<br><br>
+
+      I DON’T KNOW ABOUT CODING BUT I TRY FOR MY THANGAM 🤍<br><br>
+
+      HI THANGAMEEEE 🤍🌙🫂💯💋<br><br>
+
+      I LOVE YOU SO MUCH DA THANGAMEEEE 🤍🌙🫂💯💋<br><br>
+
+      YOU ARE MY EVERYTHING 🤍<br><br>
+
+      YOU ARE MY FRIEND, LOVER, PARTNER, MOM ETC… 🤍<br><br>
+
+      WILL YOU BE MY VALENTINE? 💌<br><br>
+
+      I LOVE YOU SO MUCH DA THANGAM 🤍<br><br>
+
+      MIZ YOU DA KARAPPAN POOCHI 🤍
+    </p>
+  </div>
+
+  <!-- Kisses -->
+  <script>
+    function createKiss() {
+      const kiss = document.createElement('div');
+      kiss.classList.add('kiss');
+      kiss.innerHTML = '💋';
+      kiss.style.left = Math.random() * 100 + 'vw';
+      kiss.style.animationDuration = (6 + Math.random() * 4) + 's';
+      document.body.appendChild(kiss);
+
+      setTimeout(() => {
+        kiss.remove();
+      }, 10000);
+    }
+
+    setInterval(createKiss, 500);
+  </script>
+
+</body>
+</html>
